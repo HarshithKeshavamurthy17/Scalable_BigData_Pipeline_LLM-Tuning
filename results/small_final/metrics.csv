@@ -1,0 +1,4 @@
+runner,rows,secs,rows_per_sec,peak_mb,bytes_out,normalized_rows,tokenized_rows,formatted_rows
+single,50000,8.78,5696.86,299.88,48086591,50000,50000,50000
+multi,50000,7.17,6977.87,258.75,48086591,50000,50000,50000
+ray,50000,213.22,234.5,134.73,48086591,50000,50000,50000

@@ -1,0 +1,11 @@
+# Generated datasets and huge outputs (reproducible via README instructions)
+data/*.jsonl
+results/*/output/
+results/*/intermediate/
+
+# Keep plots/metrics tracked
+!results/*/plots/
+!results/*/metrics.csv
+
+__pycache__/
+*.pyc
