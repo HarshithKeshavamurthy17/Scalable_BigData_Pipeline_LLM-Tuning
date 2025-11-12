@@ -152,5 +152,5 @@ Compression typically reduces size by ~70–80%.
 - `src/measure_utils.py` – metric tracking implementation.
 - `src/tokenizer_utils.py` – GPT‑2 loader with fallback.
 
-Use this document when summarising results or guiding others through reproducing the benchmark. Happy benchmarking! 🚀
+Use this document when summarising results or guiding others through reproducing the benchmark. 
 
