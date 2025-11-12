@@ -19,7 +19,7 @@
 
 ---
 
-## 📊 Project Snapshot
+## Project Snapshot
 
 | Dataset | Rows processed | Single (rows/s) | Multi (rows/s) | Ray (rows/s) | Peak Memory |
 |---------|----------------|-----------------|----------------|--------------|-------------|
@@ -30,7 +30,7 @@
 
 ---
 
-## 📁 Repository Layout
+## Repository Layout
 
 ```text
 data/
@@ -65,7 +65,7 @@ DATASET_AND_RESULTS.md
 
 ---
 
-## ⚙️ Recreate This Project on a Fresh Machine
+## Recreate This Project on a Fresh Machine
 
 1. **Clone the repository**
    ```bash
@@ -136,7 +136,7 @@ python quick_test.py
 
 ---
 
-## 🚀 Reproducing the Published Runs
+## Reproducing the Published Runs
 
 ### Small profile (50 k rows)
 ```bash
@@ -171,7 +171,7 @@ Each command:
 
 ---
 
-## 🛠 Implementation Notes
+## Implementation Notes
 
 ### Pipelines
 1. **single_process.py** – fully streaming; writes normalized/tokenized/formatted stages to disk.
@@ -204,7 +204,7 @@ All stages normalise text, tokenize with GPT‑2, then emit metadata (token IDs,
 
 ---
 
-## 🧪 Optional: Run Pipelines Individually
+## Optional: Run Pipelines Individually
 
 ```bash
 # Single-process baseline (small dataset)
@@ -226,7 +226,7 @@ python src/plot_results.py --metrics ../results/large_final/metrics.csv --output
 
 ---
 
-## 🛎 Troubleshooting & Tips
+## Troubleshooting & Tips
 
 | Issue | Fix |
 |-------|-----|
@@ -237,7 +237,7 @@ python src/plot_results.py --metrics ../results/large_final/metrics.csv --output
 
 ---
 
-## 📚 References
+## References
 
 - [Ray Documentation](https://docs.ray.io/)
 - [Transformers (Hugging Face)](https://huggingface.co/docs/transformers/)
@@ -245,10 +245,5 @@ python src/plot_results.py --metrics ../results/large_final/metrics.csv --output
 
 ---
 
-## 👤 Author
-Dirgh Jivani – METCS777 Term Project
 
-For reproducibility and additional details, see `DATASET_AND_RESULTS.md` and `INTERMEDIATE_OUTPUTS.md`.
-
-Enjoy benchmarking! 🚀
 
